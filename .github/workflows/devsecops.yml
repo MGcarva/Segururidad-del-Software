@@ -534,7 +534,7 @@ jobs:
           node-version: ${{ env.NODE_VERSION }}
       - name: Cachear Apache JMeter ${{ env.JMETER_VERSION }}
         id: cache-jmeter
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/jmeter
           key: apache-jmeter-${{ env.JMETER_VERSION }}
